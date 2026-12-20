@@ -28,3 +28,7 @@ The project explores annual premiums, claims paid, and loss ratios across differ
 
 ## Project Notes
 This project uses fictional, synthetic insurance data for educational and portfolio purposes. It does not represent actual insurance customers, policies, or financial results.
+
+## Dashboard Preview
+
+![Insurance Portfolio Dashboard](screenshots/insurance_dashboard.png)
