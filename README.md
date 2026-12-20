@@ -20,11 +20,15 @@ The project explores annual premiums, claims paid, and loss ratios across differ
 - Created summary metrics and an interactive-style dashboard.
 
 ## Key Findings
-- Total annual premiums: $64,150
-- Total claims paid: $33,050
-- Average policy loss ratio: 54.46%
-- Overall portfolio loss ratio: 51.52%
-- Number of policies analyzed: 20
+## Key Findings
+
+- **Portfolio Premiums:** The 20 policies generated $64,150 in total annual premiums.
+- **Claims Paid:** The insurance company paid $33,050 in claims across the portfolio.
+- **Overall Loss Ratio:** The portfolio had an overall loss ratio of 51.52%, meaning approximately 51.5% of premium revenue went toward claims.
+- **Property Insurance:** Property insurance had the highest average policy loss ratio among the three insurance categories, making it an area worth further investigation.
+- **Average Policy Loss Ratio:** The average individual policy loss ratio was 54.46%, compared with the 51.52% overall portfolio loss ratio.
+- **Portfolio Comparison:** Comparing premiums and claims across Auto, Property, and Liability insurance helps identify differences in performance between business segments.
+- **Potential Business Opportunity:** Further analysis of claims frequency, claim severity, and historical trends could help identify factors contributing to higher loss ratios.
 
 ## Project Notes
 This project uses fictional, synthetic insurance data for educational and portfolio purposes. It does not represent actual insurance customers, policies, or financial results.
